@@ -1,3 +1,338 @@
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>AI Infrastructure Portfolio Coverage</title><style>body{font-family:Inter,Arial,sans-serif;margin:0;background:#0b0f14;color:#e8eef5}.wrap{max-width:1200px;margin:auto;padding:32px}h1{font-size:34px;margin:0 0 8px}p{color:#aeb8c5;line-height:1.5}.legend{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.pill{padding:8px 12px;border-radius:999px;font-size:13px;font-weight:700}.owned{background:#123f2a;color:#80f0b0;border:1px solid #2cbf6d}.indirect{background:#3b3212;color:#ffd86b;border:1px solid #b58b18}.missing{background:#3a1620;color:#ff9aae;border:1px solid #c43d5b}.layer{margin:18px 0;padding:18px;border:1px solid #263342;border-radius:18px;background:#111821}.layer h2{margin:0 0 12px;font-size:22px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.card{padding:12px;border-radius:12px;background:#17212c;border:1px solid #2a3948}.card b{display:block;margin-bottom:5px}.tag{font-size:11px;text-transform:uppercase;letter-spacing:.06em}.card.owned{background:#10251b}.card.indirect{background:#2a2412}.card.missing{background:#28141a}table{width:100%;border-collapse:collapse;margin-top:18px;background:#111821;border-radius:12px;overflow:hidden}td,th{padding:12px;border-bottom:1px solid #263342;text-align:left}th{color:#d7e7ff;background:#17212c}small{color:#9aa7b5}.note{border-left:4px solid #6aa9ff;padding:12px 16px;background:#101b29;border-radius:8px}</style></head><body><div class='wrap'><h1>AI Infrastructure Supercycle: Portfolio Coverage Map</h1><p>Layer-wise view of where your current portfolio is covered, indirectly covered through ETFs, and missing. This combines your Indian stocks, US stocks, US ETFs, Indian mutual funds, and the semiconductor / photonics watchlists from the screenshots.</p><div class='legend'><span class='pill owned'>Owned directly</span><span class='pill indirect'>Indirect / ETF / adjacent exposure</span><span class='pill missing'>Missing / watchlist</span></div><div class='note'><b>Core diagnosis:</b> You are strong in compute, semiconductor ETFs, copper, power/grid, and Indian power equipment. You are weak in direct AI networking, optical interconnects, EDA/IP, and several Indian semiconductor beneficiaries.</div>
-<script>const layers=[['AI Demand / Compute',['NVIDIA','CoreWeave'],['SMH','SOXX'],['AMD','Apple','Microsoft','Amazon','Google','Meta','ByteDance']],['Memory Wall',['Micron'],['SMH','SOXX'],['SK Hynix','Samsung','Kioxia']],['Networking / Custom Silicon',[],['SMH','SOXX'],['Broadcom','Marvell','Arista','Astera Labs','Credo','Cisco']],['Optical Interconnect / Silicon Photonics',[],[],['Coherent','Lumentum','Corning','Ciena','MACOM','AOI','Infinera','Ayar Labs','Lightmatter','Ranovus','POET','Amphenol','TE Connectivity']],['EDA / IP',[],[],['Cadence','Synopsys','ARM','Ansys','Imagination']],['Equipment',['None direct'],['SMH','SOXX'],['ASML','Applied Materials','Lam Research','KLA','Tokyo Electron','ASM International','Advantest','Teradyne','BE Semiconductor']],['Foundry / Packaging',['UMC','Amkor'],['SMH','SOXX'],['TSMC','GlobalFoundries','Intel Foundry','Samsung Foundry','Tower Semiconductor','STMicroelectronics']],['Materials / Commodities',['CPER','SLVP','URNM','NALCO','NMDC','Godawari Power'],[],['Shin-Etsu','GlobalWafers','SUMCO','Siltronic','Soitec','IQE','Sumitomo Electric','Furukawa Electric']],['Power / Grid / Cooling / Water',['Voltamp','Shilchar','Thermax','Triveni Turbine','GE Power India','Waaree Energies','Waaree Renewable','Sterling & Wilson','V-Guard','Ratnamani','GRID','XLU'],[],['Vertiv','Eaton','Schneider Electric','Siemens','VA Tech Wabag','Ion Exchange']],['Indian Semiconductor Beneficiaries',['Cyient','Ratnamani'],['Voltamp','Shilchar','Thermax'],['Kaynes','CG Power','Dixon','Syrma SGS','Avalon','Inox India','Jubilant Ingrevia','GFL','Ami Organics','Venus Pipes','Tata Elxsi','HCLTech','Tejas Networks','Jyoti CNC','Macpower CNC','VA Tech Wabag','Ion Exchange','Siemens India','Schneider Electric']]];function cards(arr,cls,label){return arr.map(x=>`<div class='card ${cls}'><span class='tag'>${label}</span><b>${x}</b></div>`).join('')}document.write(layers.map(l=>`<section class='layer'><h2>${l[0]}</h2><div class='grid'>${cards(l[1],'owned','owned')}${cards(l[2],'indirect','indirect')}${cards(l[3],'missing','watchlist')}</div></section>`).join(''));</script>
-<h2>Priority gaps</h2><table><tr><th>Gap</th><th>Why it matters</th><th>Names to study first</th></tr><tr><td>AI networking</td><td>GPU clusters need switching, custom ASICs and high-speed data movement. This is the next bottleneck after compute.</td><td>Broadcom, Marvell, Arista, Astera, Credo</td></tr><tr><td>Optical interconnects</td><td>Copper hits physical limits. Scaling out and scaling up AI clusters requires optical links and silicon photonics.</td><td>Coherent, Lumentum, Corning, Ciena, MACOM</td></tr><tr><td>EDA / IP</td><td>Advanced chips depend on design software and reusable IP. These are high-moat toll booths.</td><td>Cadence, Synopsys, ARM</td></tr><tr><td>Indian semiconductor supply chain</td><td>India may win more in EMS, OSAT, gases, plant infra, water, ER&D and power equipment than in advanced fabs.</td><td>Kaynes, CG Power, Dixon, Syrma SGS, Inox India, VA Tech Wabag, Ion Exchange, Venus Pipes</td></tr></table><h2>Blunt conclusion</h2><p>Your current portfolio participates in the AI infrastructure supercycle, but mainly through <b>NVIDIA, SMH/SOXX, Micron, copper, uranium, grid, and Indian power equipment</b>. The missing layer is <b>networking plus optical interconnects</b>. That is where Marvell, Broadcom, Coherent, Lumentum, Corning, Arista, Astera, Credo, Ciena, Amphenol and TE Connectivity belong.</p><small>Static HTML artifact. Values not live-updating.</small></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Infrastructure Portfolio Coverage Dashboard</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c1016;
+      --panel: #121923;
+      --panel-2: #17212d;
+      --line: #263446;
+      --text: #edf3fa;
+      --muted: #a8b4c2;
+      --owned: #4fd18b;
+      --etf: #f1c75b;
+      --watch: #ff7c93;
+      --blue: #75b7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 28px; }
+    header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(320px, .8fr);
+      gap: 22px;
+      align-items: stretch;
+      padding: 22px 0 10px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(30px, 4vw, 52px); line-height: 1.04; letter-spacing: 0; }
+    h2 { margin: 0 0 14px; font-size: 22px; }
+    h3 { margin: 0 0 8px; font-size: 18px; }
+    p { margin: 0; color: var(--muted); }
+    .diagnosis, .summary-card, .layer, .priority, .etf-summary {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 8px;
+    }
+    .diagnosis { padding: 18px; border-left: 4px solid var(--blue); }
+    .diagnosis b { color: var(--text); }
+    .kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .kpi { padding: 14px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; }
+    .kpi span { display: block; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+    .kpi b { display: block; margin-top: 4px; font-size: 22px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .badge.owned { color: #d8ffe8; background: #102a1e; border: 1px solid #286b49; }
+    .badge.etf { color: #fff1bf; background: #302715; border: 1px solid #7d6426; }
+    .badge.watch { color: #ffd6de; background: #351821; border: 1px solid #81404e; }
+    .badge.status { color: #d9ebff; background: #13253a; border: 1px solid #2c5d8e; }
+    .section-title { margin: 28px 0 14px; display: flex; justify-content: space-between; gap: 16px; align-items: end; }
+    .section-title p { max-width: 720px; }
+    .etf-summary { padding: 18px; }
+    .etf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .etf-item { padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); }
+    .etf-item b { display: block; }
+    .etf-item small, .item small { display: block; margin-top: 4px; color: var(--muted); }
+    .layers { display: grid; gap: 14px; }
+    .layer { padding: 18px; }
+    .layer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 14px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+    }
+    .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .col { background: #0f151d; border: 1px solid var(--line); border-radius: 8px; padding: 12px; min-width: 0; }
+    .col-title { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .items { display: grid; gap: 8px; }
+    .item { padding: 10px; border-radius: 8px; border: 1px solid #2b394b; background: #151e29; }
+    .item b { display: block; overflow-wrap: anywhere; }
+    .notes { margin-top: 12px; display: grid; gap: 8px; }
+    .note { color: var(--muted); font-size: 14px; padding: 9px 10px; border: 1px dashed #34465c; border-radius: 8px; }
+    .priority { padding: 18px; margin-top: 14px; }
+    .priority-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; counter-reset: gaps; }
+    .gap { counter-increment: gaps; display: flex; gap: 10px; align-items: center; padding: 10px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; }
+    .gap:before { content: counter(gaps); display: grid; place-items: center; width: 26px; height: 26px; flex: 0 0 26px; border-radius: 999px; background: #223247; color: #dbeaff; font-weight: 800; }
+    footer { color: var(--muted); font-size: 13px; padding: 24px 0 8px; }
+    @media (max-width: 860px) {
+      .wrap { padding: 18px; }
+      header { grid-template-columns: 1fr; }
+      .cols { grid-template-columns: 1fr; }
+      .layer-head { display: grid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <h1>AI Infrastructure Portfolio Coverage Dashboard</h1>
+        <div class="diagnosis">
+          <p><b>The portfolio already participates in the AI infrastructure supercycle, but the exposure is uneven.</b> It is strong in GPU compute, semiconductor ETFs, copper/materials, and India power infrastructure. It is moderate in memory, foundry, and packaging. The biggest missing layer is direct exposure to networking, optical interconnects, and silicon photonics.</p>
+        </div>
+        <div class="legend">
+          <span class="badge owned">Owned Direct</span>
+          <span class="badge etf">ETF Exposure</span>
+          <span class="badge watch">Watchlist / Missing</span>
+        </div>
+      </div>
+      <div class="summary-card kpis">
+        <div class="kpi"><span>Layer Coverage</span><b>9 themes</b></div>
+        <div class="kpi"><span>Strong / Good</span><b>3 layers</b></div>
+        <div class="kpi"><span>Moderate</span><b>3 layers</b></div>
+        <div class="kpi"><span>Weak / Missing</span><b>3 layers</b></div>
+      </div>
+    </header>
+
+    <section class="section-title">
+      <div>
+        <h2>ETF Wrappers Mapped To Themes</h2>
+        <p>ETFs are wrappers, not separate layers. Each one is repeated inside the relevant thematic card below.</p>
+      </div>
+    </section>
+    <section class="etf-summary" id="etfSummary"></section>
+
+    <section class="section-title">
+      <div>
+        <h2>Layer-Wise Exposure</h2>
+        <p>Each layer separates owned companies, ETF wrapper exposure, and missing or watchlist names.</p>
+      </div>
+    </section>
+    <section class="layers" id="layers"></section>
+
+    <section class="section-title">
+      <div>
+        <h2>Priority Gaps</h2>
+        <p>Key research list based on the weak and missing layers. This is not a recommendation list.</p>
+      </div>
+    </section>
+    <section class="priority">
+      <div class="priority-list" id="priorityList"></div>
+    </section>
+
+    <footer>
+      Static dashboard. Values are shown in INR from the provided portfolio snapshot and are not live-updating. ETF exposure is described as basket or likely indirect exposure unless exact constituents are available.
+    </footer>
+  </main>
+
+  <script>
+    const money = value => value ? `₹${value.toLocaleString("en-IN")}` : "";
+
+    const etfs = [
+      { name: "VanEck Semiconductor ETF", ticker: "SMH", valueINR: 53151, theme: "Semiconductors / AI compute", note: "Main semiconductor ETF exposure" },
+      { name: "iShares Semiconductor ETF", ticker: "SOXX", valueINR: 10852, theme: "Semiconductors / AI compute", note: "Secondary semiconductor ETF exposure" },
+      { name: "United States Copper Index Fund", ticker: "CPER", valueINR: 7612, theme: "Copper / materials", note: "Copper wrapper exposure" },
+      { name: "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund", ticker: "GRID", valueINR: 1979, theme: "Smart grid / power infrastructure", note: "Grid infrastructure wrapper exposure" },
+      { name: "Utilities Select Sector SPDR ETF", ticker: "XLU", valueINR: 1827, theme: "Utilities / power demand", note: "Utilities wrapper exposure" },
+      { name: "Sprott Uranium Miners ETF", ticker: "URNM", valueINR: 1615, theme: "Uranium / nuclear fuel", note: "Nuclear fuel wrapper exposure" },
+      { name: "iShares MSCI Global Silver and Metals Miners ETF", ticker: "SLVP", valueINR: 1415, theme: "Silver / metals miners", note: "Silver miners wrapper exposure" }
+    ];
+
+    const layers = [
+      {
+        title: "AI Demand / Data Centers",
+        thesis: "AI data centers create the demand signal for accelerators, memory, networking, power, and cooling.",
+        coverageStatus: "Moderate",
+        directHoldings: [
+          { name: "NVIDIA", valueINR: 37042, note: "GPU compute and AI accelerator leader" },
+          { name: "CoreWeave", valueINR: 948, note: "AI data-center demand layer" }
+        ],
+        etfNames: [],
+        indirectExposureNotes: ["Semiconductor ETF exposure supports this layer, but hyperscaler exposure is not owned directly here."],
+        missingWatchlist: ["Microsoft", "Amazon", "Meta", "Google"]
+      },
+      {
+        title: "GPU Compute / Semiconductors",
+        thesis: "The core compute layer where accelerators, fabless design, and semiconductor baskets sit.",
+        coverageStatus: "Strong",
+        directHoldings: [
+          { name: "NVIDIA", valueINR: 37042, note: "GPU compute / AI accelerator" },
+          { name: "Qualcomm", valueINR: 1944, note: "Fabless chip design" }
+        ],
+        etfNames: [etfs[0], etfs[1]],
+        indirectExposureNotes: ["SMH and SOXX provide semiconductor basket exposure. Do not assume exact constituent weights without current ETF holdings."],
+        missingWatchlist: ["AMD", "Broadcom", "Marvell", "ASML", "Applied Materials", "Lam Research", "KLA"]
+      },
+      {
+        title: "Memory Wall",
+        thesis: "AI workloads are constrained by bandwidth and memory capacity as model sizes and inference demand rise.",
+        coverageStatus: "Moderate",
+        directHoldings: [
+          { name: "Micron", valueINR: 2001, note: "Memory wall exposure" }
+        ],
+        etfNames: [etfs[0], etfs[1]],
+        indirectExposureNotes: ["Semiconductor ETFs may provide likely indirect memory-chain exposure."],
+        missingWatchlist: ["SK Hynix", "Samsung", "Kioxia"]
+      },
+      {
+        title: "Networking / Connectivity Wall",
+        thesis: "Large GPU clusters need switching, custom silicon, and high-speed data movement.",
+        coverageStatus: "Weak",
+        directHoldings: [],
+        etfNames: [
+          { ...etfs[0], note: "Semiconductor basket exposure; likely indirect exposure only" },
+          { ...etfs[1], note: "Semiconductor basket exposure; likely indirect exposure only" }
+        ],
+        indirectExposureNotes: ["This is the biggest direct-equity gap after compute."],
+        missingWatchlist: ["Broadcom", "Marvell", "Arista Networks", "Astera Labs", "Credo Technology"]
+      },
+      {
+        title: "Optical Interconnect / Silicon Photonics",
+        thesis: "Copper reaches physical limits as clusters scale. Optical links and silicon photonics become more important.",
+        coverageStatus: "Missing",
+        directHoldings: [],
+        etfNames: [],
+        indirectExposureNotes: ["No meaningful direct or ETF wrapper exposure identified from the provided snapshot."],
+        missingWatchlist: ["Coherent", "Lumentum", "Corning", "Ciena", "MACOM", "AOI / Applied Optoelectronics", "POET Technologies", "Infinera", "Ayar Labs", "Lightmatter", "Ranovus", "Celestial AI", "Lightelligence"]
+      },
+      {
+        title: "Foundry / Packaging / Testing",
+        thesis: "Manufacturing, assembly, test, and advanced packaging convert designs into usable AI hardware.",
+        coverageStatus: "Moderate",
+        directHoldings: [
+          { name: "United Microelectronics", valueINR: 2180, note: "Foundry exposure" },
+          { name: "Amkor Technology", valueINR: 1794, note: "Assembly / testing / packaging" }
+        ],
+        etfNames: [etfs[0], etfs[1]],
+        indirectExposureNotes: ["SMH and SOXX provide semiconductor basket exposure around fabs, equipment, and packaging, depending on constituents."],
+        missingWatchlist: ["TSMC", "GlobalFoundries", "Samsung Foundry", "Intel Foundry", "Tower Semiconductor", "Advantest", "Teradyne"]
+      },
+      {
+        title: "Materials / Commodities",
+        thesis: "AI infrastructure needs copper, aluminium, silver, uranium, mining, and industrial materials capacity.",
+        coverageStatus: "Good",
+        directHoldings: [
+          { name: "Nalco", note: "Aluminium / materials" },
+          { name: "NMDC", note: "Mining / materials" },
+          { name: "Godawari Power & Ispat", note: "Industrial metals / capex proxy" }
+        ],
+        etfNames: [etfs[2], etfs[5], etfs[6]],
+        indirectExposureNotes: ["CPER, URNM, and SLVP map to copper, uranium, and silver/metals miners rather than a separate ETF layer."],
+        missingWatchlist: ["Shin-Etsu", "GlobalWafers", "SUMCO", "Siltronic", "Soitec", "IQE"]
+      },
+      {
+        title: "Power / Grid / Cooling / Utilities",
+        thesis: "AI data centers raise demand for transformers, grid equipment, power systems, renewables, cooling, and utilities.",
+        coverageStatus: "Good",
+        directHoldings: [
+          { name: "Voltamp Transformers", note: "Power / transformers" },
+          { name: "Shilchar Technologies", note: "Power / transformers" },
+          { name: "Thermax", note: "Industrial utilities / energy systems" },
+          { name: "Triveni Turbine", note: "Industrial power equipment" },
+          { name: "GE Power India", note: "Power equipment" },
+          { name: "Waaree Energies", note: "Solar / power infra" },
+          { name: "Waaree Renewable Technologies", note: "Renewable infra" },
+          { name: "Sterling & Wilson Renewable Energy", note: "Renewable EPC" },
+          { name: "V-Guard Industries", note: "Electrical equipment" },
+          { name: "Indus Towers", note: "Digital infrastructure" }
+        ],
+        etfNames: [etfs[3], etfs[4]],
+        indirectExposureNotes: ["GRID and XLU belong inside this power and utilities layer."],
+        missingWatchlist: ["Vertiv", "Eaton", "Schneider Electric", "Siemens", "VA Tech Wabag", "Ion Exchange"]
+      },
+      {
+        title: "Indian Semiconductor Beneficiaries",
+        thesis: "India may benefit through EMS, OSAT, gases, plant infrastructure, water, ER&D, and power equipment.",
+        coverageStatus: "Weak / Moderate",
+        directHoldings: [
+          { name: "Ratnamani Metals & Tubes", note: "Semiconductor plant tubes / industrial infra" },
+          { name: "Cyient", note: "ER&D services" }
+        ],
+        etfNames: [],
+        indirectExposureNotes: ["Several owned power and industrial holdings are adjacent rather than pure semiconductor beneficiaries."],
+        missingWatchlist: ["Kaynes Technology", "CG Power", "Dixon Technologies", "Syrma SGS", "Avalon Technologies", "Inox India", "Jubilant Ingrevia", "GFL", "Ami Organics", "Venus Pipes", "Tata Elxsi", "HCLTech", "Tejas Networks", "Macpower CNC", "Jyoti CNC", "VA Tech Wabag", "Ion Exchange", "Siemens", "Schneider Electric"]
+      }
+    ];
+
+    const priorityGaps = [
+      "Broadcom", "Marvell", "Arista Networks", "Astera Labs", "Credo Technology", "Coherent",
+      "Lumentum", "Corning", "Ciena", "Amphenol / TE Connectivity", "Vertiv / Eaton / Schneider",
+      "Kaynes / CG Power / Dixon / Syrma SGS"
+    ];
+
+    function renderItem(item, type) {
+      const value = item.valueINR ? `<small>${money(item.valueINR)}</small>` : "";
+      const note = item.note ? `<small>${item.note}</small>` : "";
+      const ticker = item.ticker ? ` <span class="badge ${type}">${item.ticker}</span>` : "";
+      return `<div class="item"><b>${item.name}${ticker}</b>${value}${note}</div>`;
+    }
+
+    document.getElementById("etfSummary").innerHTML = `<div class="etf-grid">${etfs.map(etf => `
+      <div class="etf-item">
+        <b>${etf.ticker} · ${money(etf.valueINR)}</b>
+        <small>${etf.name}</small>
+        <small>${etf.theme}</small>
+      </div>`).join("")}</div>`;
+
+    document.getElementById("layers").innerHTML = layers.map(layer => `
+      <article class="layer">
+        <div class="layer-head">
+          <div>
+            <h3>${layer.title}</h3>
+            <p>${layer.thesis}</p>
+          </div>
+          <span class="badge status">${layer.coverageStatus}</span>
+        </div>
+        <div class="cols">
+          <div class="col">
+            <div class="col-title"><b>Direct Holdings</b><span class="badge owned">Owned Direct</span></div>
+            <div class="items">${layer.directHoldings.length ? layer.directHoldings.map(item => renderItem(item, "owned")).join("") : `<div class="item"><b>None meaningful</b><small>No direct exposure identified.</small></div>`}</div>
+          </div>
+          <div class="col">
+            <div class="col-title"><b>ETF Names</b><span class="badge etf">ETF Exposure</span></div>
+            <div class="items">${layer.etfNames.length ? layer.etfNames.map(item => renderItem(item, "etf")).join("") : `<div class="item"><b>None meaningful</b><small>No ETF wrapper mapped to this layer.</small></div>`}</div>
+          </div>
+          <div class="col">
+            <div class="col-title"><b>Missing / Watchlist</b><span class="badge watch">Watchlist / Missing</span></div>
+            <div class="items">${layer.missingWatchlist.map(name => `<div class="item"><b>${name}</b></div>`).join("")}</div>
+          </div>
+        </div>
+        <div class="notes">${layer.indirectExposureNotes.map(note => `<div class="note">${note}</div>`).join("")}</div>
+      </article>
+    `).join("");
+
+    document.getElementById("priorityList").innerHTML = priorityGaps.map(name => `<div class="gap"><b>${name}</b></div>`).join("");
+  </script>
+</body>
+</html>
